@@ -1,114 +1,177 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
     <meta name="theme-color" content="#10100f">
     <meta name="color-scheme" content="dark">
 
-    <meta name="description" content="Lens Studio PV. Fotografía, film y contenido visual en Puerto Vallarta. Bodas, XV años, retratos, eventos, fotografía aérea y más.">
-    <meta name="keywords" content="Lens Studio PV, fotografía Puerto Vallarta, video, bodas, XV años, retratos, dron, eventos">
+    <meta name="description"
+          content="Lens Studio PV. Fotografía, film y contenido visual en Puerto Vallarta. Bodas, XV años, retratos, eventos y fotografía aérea.">
+
+    <meta name="keywords"
+          content="Lens Studio PV, fotografía Puerto Vallarta, bodas, XV años, retratos, video, dron">
+
     <meta name="author" content="Lens Studio PV">
 
-    <meta property="og:title" content="Lens Studio PV | Photo · Film · Content">
-    <meta property="og:description" content="Historias reales. Perspectivas extraordinarias. Recuerdos para siempre.">
+    <meta property="og:title"
+          content="Lens Studio PV | Photo · Film · Content">
+
+    <meta property="og:description"
+          content="Historias reales. Perspectivas extraordinarias. Recuerdos para siempre.">
+
     <meta property="og:type" content="website">
 
     <title>Lens Studio PV | Photo · Film · Content</title>
+
 
     <!-- FUENTES -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+          rel="stylesheet">
+
 
     <!-- ICONOS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
+
+    <!-- ESTILOS -->
     <link rel="stylesheet" href="css/style.css">
+
 
     <!-- JAVASCRIPT -->
     <script src="js/script.js" defer></script>
+
 </head>
+
 
 <body>
 
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <!-- ==================================================
+         PRELOADER
+    =================================================== -->
 
-    <!-- PRELOADER -->
-    <div class="site-loader" id="preloader" aria-label="Cargando Lens Studio">
-        <div class="loader-mark">
-            <span>L</span>
-            <i></i>
+    <div class="preloader" id="preloader">
+
+        <div class="preloader-symbol">
+            L<span>.</span>
         </div>
 
-        <p class="loader-name">
-            LENS <span>STUDIO PV</span>
-        </p>
+        <div class="preloader-name">
+            <strong>LENS STUDIO</strong>
+            <small>PUERTO VALLARTA</small>
+        </div>
 
-        <div class="loader-track">
+        <div class="preloader-progress">
             <span></span>
         </div>
 
-        <small>PREPARANDO TU EXPERIENCIA</small>
+        <p>PREPARANDO TU EXPERIENCIA</p>
+
     </div>
 
-    <!-- PROGRESO DE SCROLL -->
-    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- CURSOR PERSONALIZADO -->
-    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+    <!-- ==================================================
+         PROGRESO DE PÁGINA
+    =================================================== -->
+
+    <div class="scroll-progress"
+         id="scrollProgress"
+         aria-hidden="true">
+    </div>
 
 
-    <!-- HEADER -->
-    <header class="site-header" id="header">
+    <!-- ==================================================
+         CURSOR PARA COMPUTADORAS
+         En móviles permanece desactivado.
+    =================================================== -->
 
-        <div class="header-inner">
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
 
-            <!-- LOGOTIPO -->
-            <a class="brand" href="#inicio" aria-label="Lens Studio PV, inicio">
 
-                <span class="brand-symbol">
+    <!-- ==================================================
+         ENCABEZADO
+    =================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-container">
+
+
+            <!-- IDENTIDAD -->
+            <a href="#inicio"
+               class="brand"
+               aria-label="Lens Studio PV, inicio">
+
+                <span class="brand-icon">
                     L<span>.</span>
                 </span>
 
-                <span class="brand-wordmark">
+                <span class="brand-text">
+
                     <strong>LENS</strong>
+
                     <small>STUDIO PV</small>
+
                 </span>
 
             </a>
 
 
-            <!-- NAVEGACIÓN -->
-            <nav class="main-nav" id="navbar" aria-label="Navegación principal">
 
-                <a class="nav-link" href="#inicio">Inicio</a>
-                <a class="nav-link" href="#esencia">Estudio</a>
-                <a class="nav-link" href="#colecciones">Colecciones</a>
-                <a class="nav-link" href="#experiencia">Experiencia</a>
-                <a class="nav-link" href="#contacto">Contacto</a>
+            <!-- NAVEGACIÓN -->
+            <nav class="navbar"
+                 id="navbar"
+                 aria-label="Navegación principal">
+
+                <a href="#inicio" class="nav-link">
+                    Inicio
+                </a>
+
+                <a href="#estudio" class="nav-link">
+                    Estudio
+                </a>
+
+                <a href="#colecciones" class="nav-link">
+                    Colecciones
+                </a>
+
+                <a href="#experiencia" class="nav-link">
+                    Experiencia
+                </a>
+
+                <a href="#contacto" class="nav-link">
+                    Contacto
+                </a>
 
             </nav>
 
 
-            <!-- ACCIONES DEL HEADER -->
+
+            <!-- ACCIONES -->
             <div class="header-actions">
 
-                <a class="header-cta magnetic"
-                   href="https://wa.me/523221502021"
+                <a href="https://wa.me/523221502021"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="noopener noreferrer"
+                   class="header-whatsapp">
 
                     <span>Hablemos</span>
+
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
 
                 </a>
 
-                <!-- MENÚ MÓVIL -->
+
+                <!-- BOTÓN MÓVIL -->
                 <button class="menu-toggle"
                         id="menuToggle"
                         type="button"
@@ -128,270 +191,394 @@
     </header>
 
 
-    <!-- CONTENIDO PRINCIPAL -->
-    <main id="contenido">
+
+    <!-- ==================================================
+         CONTENIDO PRINCIPAL
+    =================================================== -->
+
+    <main>
 
 
-        <!-- ==========================================
-             HERO / EXPERIENCIA 3D
-        =========================================== -->
+        <!-- ==================================================
+             HERO / PORTADA
+        =================================================== -->
 
         <section class="hero" id="inicio">
 
-            <div class="hero-background" aria-hidden="true">
+
+            <!-- FONDO -->
+            <div class="hero-background">
 
                 <img
                     src="imagenes/hero.jpg"
                     alt=""
-                    class="hero-photo"
+                    class="hero-background-image"
                     fetchpriority="high">
 
-                <div class="hero-grain"></div>
+                <div class="hero-background-overlay"></div>
+
+                <div class="hero-noise"></div>
 
             </div>
 
-            <div class="hero-shade"></div>
-            <div class="hero-grid-lines" aria-hidden="true"></div>
 
 
-            <div class="hero-inner page-shell">
+            <!-- CONTENIDO -->
+            <div class="hero-container">
 
-                <!-- TEXTO PRINCIPAL -->
-                <div class="hero-copy" data-reveal="up">
 
-                    <div class="eyebrow">
-                        <span class="eyebrow-line"></span>
-                        PUERTO VALLARTA · MÉXICO
+                <!-- TEXTO -->
+                <div class="hero-copy" data-reveal>
+
+                    <div class="hero-location">
+
+                        <span class="location-line"></span>
+
+                        <span>PUERTO VALLARTA · MÉXICO</span>
+
                     </div>
 
-                    <p class="hero-overline">
+
+                    <p class="hero-category">
                         PHOTO <i>·</i> FILM <i>·</i> CONTENT
                     </p>
 
+
                     <h1>
-                        La vida sucede<br>
-                        una vez. <em>Hazla</em><br>
-                        <em>inolvidable.</em>
+
+                        No solo captures<br>
+
+                        el momento.<br>
+
+                        <em>Hazlo eterno.</em>
+
                     </h1>
 
+
                     <p class="hero-description">
-                        Creamos fotografías y películas que conservan
-                        lo que las palabras no siempre pueden contar:
-                        emociones, lugares y momentos irrepetibles.
+
+                        Creamos imágenes, películas y experiencias
+                        visuales que conservan las emociones de
+                        cada historia.
+
                     </p>
+
 
                     <div class="hero-buttons">
 
                         <a href="#colecciones"
-                           class="button button-light magnetic">
+                           class="button button-primary">
 
-                            <span>Explorar nuestro trabajo</span>
+                            <span>Explorar portafolio</span>
+
                             <i class="fa-solid fa-arrow-right"></i>
 
                         </a>
 
-                        <a href="#contacto" class="text-button">
-                            Cuéntanos tu idea <span>↗</span>
+
+                        <a href="#contacto"
+                           class="button button-text">
+
+                            Cuéntanos tu idea
+
+                            <span>↗</span>
+
                         </a>
 
                     </div>
 
-                    <div class="hero-proof">
-                        <span class="proof-line"></span>
-                        <span>IMÁGENES CON INTENCIÓN. HISTORIAS CON ALMA.</span>
+
+                    <div class="hero-footnote">
+
+                        <span></span>
+
+                        FOTOGRAFÍA CON IDENTIDAD. HISTORIAS CON EMOCIÓN.
+
                     </div>
 
                 </div>
 
 
-                <!-- OBJETO 3D -->
-                <div class="hero-art" data-reveal="scale">
 
-                    <div class="art-topline">
-                        <span>OBJETO 01 / LENTE</span>
-                        <span>INTERACTIVE STUDY</span>
+                <!-- ==================================================
+                     MODELO 3D DE LA CÁMARA
+                =================================================== -->
+
+                <div class="camera-showcase" data-reveal>
+
+
+                    <!-- CABECERA DEL OBJETO -->
+                    <div class="camera-showcase-header">
+
+                        <span>EQUIPO CREATIVO / 001</span>
+
+                        <span>CANON EOS M50 MARK II</span>
+
                     </div>
 
-                    <div class="three-stage"
-                         id="hero3D"
-                         aria-label="Objeto tridimensional interactivo de un lente fotográfico">
 
-                        <!-- VISUAL DE RESPALDO -->
-                        <div class="three-fallback"
-                             id="webglFallback"
+                    <!-- ESCENA 3D -->
+                    <div class="camera-stage"
+                         id="cameraStage"
+                         aria-label="Cámara Canon M50 Mark II con adaptador y lente de 50 milímetros. Puedes girarla arrastrando con el dedo.">
+
+
+                        <!-- FALLBACK SI NO CARGA THREE.JS -->
+                        <div class="camera-fallback"
+                             id="cameraFallback"
                              aria-hidden="true">
 
-                            <div class="fallback-lens">
-                                <span></span>
-                                <i></i>
+                            <div class="fallback-camera">
+
+                                <div class="fallback-viewfinder"></div>
+
+                                <div class="fallback-body">
+
+                                    <div class="fallback-grip"></div>
+
+                                    <div class="fallback-logo">
+                                        CANON
+                                    </div>
+
+                                </div>
+
+                                <div class="fallback-adapter"></div>
+
+                                <div class="fallback-lens">
+
+                                    <div class="fallback-lens-ring"></div>
+
+                                    <div class="fallback-glass"></div>
+
+                                    <span>50mm</span>
+
+                                </div>
+
                             </div>
 
                         </div>
 
-                    </div>
 
-                    <div class="art-caption">
-
-                        <span class="caption-index">01</span>
-
-                        <span>
-                            EL ARTE DE OBSERVAR<br>
-                            DESDE OTRA PERSPECTIVA
-                        </span>
-
-                        <span class="caption-plus">+</span>
+                        <!-- THREE.JS INSERTARÁ AQUÍ EL CANVAS -->
 
                     </div>
 
-                    <button class="object-control"
-                            id="replay3D"
-                            type="button">
 
-                        <i class="fa-solid fa-arrows-rotate"></i>
-                        <span>REINICIAR MOVIMIENTO</span>
+                    <!-- INFORMACIÓN DEL EQUIPO -->
+                    <div class="camera-details">
 
-                    </button>
+                        <div class="camera-product-name">
 
-                    <div class="art-coordinate" aria-hidden="true">
-                        20° 39' N&nbsp; · &nbsp;105° 13' W
+                            <strong>EOS M50 MARK II</strong>
+
+                            <span>EF-EOS M ADAPTER · 50mm</span>
+
+                        </div>
+
+
+                        <button class="camera-replay"
+                                id="cameraReplay"
+                                type="button"
+                                aria-label="Reiniciar movimiento de cámara">
+
+                            <i class="fa-solid fa-arrows-rotate"></i>
+
+                            <span>ROTAR CÁMARA</span>
+
+                        </button>
+
                     </div>
+
+
+                    <div class="camera-touch-hint">
+
+                        <i class="fa-solid fa-hand-pointer"></i>
+
+                        ARRASTRA PARA EXPLORAR
+
+                    </div>
+
 
                 </div>
+
 
             </div>
 
 
-            <!-- PIE DEL HERO -->
-            <div class="hero-footer page-shell">
 
-                <a class="scroll-cue" href="#manifiesto">
+            <!-- INDICADOR INFERIOR -->
+            <div class="hero-bottom">
 
-                    <span class="scroll-cue-line"></span>
-                    <span>SCROLL PARA DESCUBRIR</span>
+                <a href="#manifiesto" class="scroll-discover">
+
+                    <span class="scroll-line"></span>
+
+                    <span>DESLIZA PARA DESCUBRIR</span>
 
                 </a>
 
-                <span class="hero-counter">
+
+                <span class="hero-pagination">
                     01 <i>/</i> 07
                 </span>
 
-                <span class="hero-side-note">
-                    CAPTURAMOS LO QUE IMPORTA.
+
+                <span class="hero-coordinate">
+                    20° 39' N · 105° 13' W
                 </span>
 
             </div>
 
         </section>
 
-
-
-        <!-- ==========================================
+        <!-- ==================================================
              MANIFIESTO
-        =========================================== -->
+        =================================================== -->
 
-        <section class="manifesto section-space" id="manifiesto">
+        <section class="manifesto section-space"
+                 id="manifiesto">
 
-            <div class="page-shell manifesto-inner" data-reveal="up">
+            <div class="page-container" data-reveal>
 
-                <p class="section-label">
+                <span class="section-eyebrow">
                     01 — NUESTRA FILOSOFÍA
-                </p>
+                </span>
+
 
                 <h2>
-                    No se trata solo de mirar.<br>
-                    Se trata de <em>sentir lo que ves.</em>
+
+                    Hay momentos que pasan.<br>
+
+                    Y otros que <em>permanecen.</em>
+
                 </h2>
+
 
                 <div class="manifesto-bottom">
 
-                    <span class="gold-rule"></span>
+                    <span class="manifesto-line"></span>
 
                     <p>
+
                         Una mirada creativa, una luz irrepetible
-                        y una historia que merece permanecer.
+                        y una historia que merece ser recordada.
+
                     </p>
 
                 </div>
 
             </div>
 
-            <div class="manifesto-watermark" aria-hidden="true">
+
+            <span class="manifesto-watermark" aria-hidden="true">
                 LENS
-            </div>
+            </span>
 
         </section>
 
 
 
-        <!-- ==========================================
-             ESTUDIO / NOSOTROS
-        =========================================== -->
+        <!-- ==================================================
+             SOBRE EL ESTUDIO
+        =================================================== -->
 
-        <section class="about section-space" id="esencia">
+        <section class="about section-space"
+                 id="estudio">
 
-            <div class="page-shell about-grid">
+            <div class="page-container about-layout">
+
 
                 <!-- IMAGEN -->
-                <div class="about-visual" data-reveal="left">
+                <div class="about-visual" data-reveal>
 
-                    <div class="about-image-wrap">
+                    <div class="about-photo-frame">
 
                         <img
                             src="imagenes/portada.jpeg"
-                            alt="El universo creativo de Lens Studio PV"
+                            alt="Universo creativo de Lens Studio PV"
                             loading="lazy">
 
-                        <div class="image-frame"></div>
+                        <div class="about-photo-border"></div>
 
-                        <div class="image-stamp">
-                            <span>LS</span>
-                            <small>EST. / PV</small>
+
+                        <div class="about-photo-stamp">
+
+                            <strong>LS</strong>
+
+                            <span>PUERTO VALLARTA</span>
+
                         </div>
 
                     </div>
 
-                    <div class="about-image-note">
-                        <span>FIG. 01</span>
-                        <span>UNA MIRADA PROPIA</span>
+
+                    <div class="about-photo-caption">
+
+                        <span>FIG. 001</span>
+
+                        <span>LA MIRADA LENS STUDIO</span>
+
                     </div>
 
                 </div>
 
 
-                <!-- TEXTO -->
-                <div class="about-copy" data-reveal="right">
 
-                    <p class="section-label">
+                <!-- TEXTO -->
+                <div class="about-content" data-reveal>
+
+                    <span class="section-eyebrow">
                         02 — EL ESTUDIO
-                    </p>
+                    </span>
+
 
                     <h2>
-                        Las mejores historias<br>
-                        no se <em>repiten.</em>
+
+                        Una historia<br>
+
+                        merece una<br>
+
+                        <em>mirada especial.</em>
+
                     </h2>
 
-                    <p class="body-large">
-                        En Lens Studio PV creemos que cada instante tiene
-                        una personalidad propia. Nuestro trabajo es
-                        descubrirla y convertirla en una pieza visual
-                        que puedas volver a sentir.
+
+                    <p class="about-lead">
+
+                        En Lens Studio PV creemos que una fotografía
+                        no debe limitarse a mostrar lo que ocurrió.
+                        Debe hacerte recordar cómo se sintió.
+
                     </p>
 
-                    <p class="body-muted">
-                        Combinamos fotografía, video, composición y una
-                        edición cuidada para crear imágenes naturales,
-                        elegantes y con carácter. Desde una historia íntima
-                        hasta una perspectiva aérea, cada proyecto recibe
-                        una mirada especial.
+
+                    <p class="about-description">
+
+                        Trabajamos fotografía, video y contenido
+                        visual con atención a la composición,
+                        la iluminación, los detalles y la naturalidad.
+
+                        Cada proyecto comienza con una idea y termina
+                        convirtiéndose en una experiencia que
+                        puedes conservar.
+
                     </p>
 
-                    <a class="underlined-link" href="#experiencia">
-                        CONOCE NUESTRA FORMA DE TRABAJAR
+
+                    <a href="#colecciones"
+                       class="about-link">
+
+                        CONOCE NUESTRO TRABAJO
+
                         <i class="fa-solid fa-arrow-right"></i>
+
                     </a>
 
+
                     <div class="about-signature">
+
                         Lens Studio <span>PV</span>
+
                     </div>
 
                 </div>
@@ -402,45 +589,150 @@
 
 
 
-        <!-- ==========================================
-             COLECCIONES / PORTAFOLIO
-        =========================================== -->
+        <!-- ==================================================
+             EQUIPO / FILOSOFÍA TÉCNICA
+        =================================================== -->
 
-        <section class="collections section-space" id="colecciones">
+        <section class="gear-section">
 
-            <div class="page-shell">
+            <div class="page-container gear-layout">
 
-                <div class="section-heading" data-reveal="up">
 
-                    <div>
+                <div class="gear-heading" data-reveal>
 
-                        <p class="section-label">
-                            03 — PORTAFOLIO
-                        </p>
+                    <span class="section-eyebrow">
+                        03 — HERRAMIENTAS CREATIVAS
+                    </span>
 
-                        <h2>
-                            Historias en<br>
-                            <em>perspectiva.</em>
-                        </h2>
+                    <h2>
 
-                    </div>
+                        La tecnología<br>
 
-                    <div class="heading-aside">
+                        al servicio de<br>
 
-                        <p>
-                            Cada proyecto es distinto.<br>
-                            Esta es una muestra de lo que podemos
-                            contar juntos.
-                        </p>
+                        <em>la historia.</em>
 
-                        <span>
-                            DESLIZA Y EXPLORA
-                            <i class="fa-solid fa-arrow-down"></i>
-                        </span>
+                    </h2>
+
+                </div>
+
+
+                <div class="gear-content" data-reveal>
+
+                    <p>
+
+                        Detrás de cada imagen existe una combinación
+                        de técnica, creatividad y equipo.
+                        Utilizamos herramientas que nos permiten
+                        explorar diferentes perspectivas y
+                        contar cada historia con intención.
+
+                    </p>
+
+
+                    <div class="gear-specs">
+
+                        <div class="gear-spec">
+
+                            <span>01</span>
+
+                            <div>
+                                <strong>FOTOGRAFÍA</strong>
+                                <small>Retrato, eventos y momentos.</small>
+                            </div>
+
+                            <i class="fa-solid fa-camera"></i>
+
+                        </div>
+
+
+                        <div class="gear-spec">
+
+                            <span>02</span>
+
+                            <div>
+                                <strong>PRODUCCIÓN VISUAL</strong>
+                                <small>Video, edición y narrativa.</small>
+                            </div>
+
+                            <i class="fa-solid fa-film"></i>
+
+                        </div>
+
+
+                        <div class="gear-spec">
+
+                            <span>03</span>
+
+                            <div>
+                                <strong>VISTA AÉREA</strong>
+                                <small>Perspectivas desde el aire.</small>
+                            </div>
+
+                            <i class="fa-solid fa-drone"></i>
+
+                        </div>
 
                     </div>
 
                 </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PORTAFOLIO
+        =================================================== -->
+
+        <section class="collections section-space"
+                 id="colecciones">
+
+            <div class="page-container">
+
+
+                <!-- ENCABEZADO -->
+                <div class="collections-heading" data-reveal>
+
+                    <div>
+
+                        <span class="section-eyebrow">
+                            04 — NUESTRO PORTAFOLIO
+                        </span>
+
+                        <h2>
+
+                            Historias en<br>
+
+                            <em>perspectiva.</em>
+
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+
+                        Siete universos visuales.
+                        Una misma pasión por capturar
+                        lo que realmente importa.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- FILTROS VISUALES -->
+                <div class="collection-intro" data-reveal>
+
+                    <span>EXPLORA NUESTRAS COLECCIONES</span>
+
+                    <span>DESLIZA PARA DESCUBRIR <i>↓</i></span>
+
+                </div>
+
 
 
                 <!-- TARJETAS -->
@@ -448,240 +740,320 @@
 
 
                     <!-- BODAS -->
-                    <a class="collection-card card-tall"
-                       href="bodas.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="bodas.html"
+                       class="collection-card collection-tall"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/bodas/portada.png"
-                            alt="Fotografía de bodas Lens Studio PV"
+                            alt="Fotografía de bodas"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>01 / 07</span>
+
                             <span>LOVE STORIES</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Bodas</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 El comienzo de un para siempre.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- XV AÑOS -->
-                    <a class="collection-card"
-                       href="xv.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="xv.html"
+                       class="collection-card"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/xv/portada.png"
-                            alt="Fotografía de XV años Lens Studio PV"
+                            alt="Fotografía de XV años"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>02 / 07</span>
+
                             <span>CELEBRATIONS</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>XV Años</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 Una noche, miles de recuerdos.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- RETRATOS -->
-                    <a class="collection-card"
-                       href="retratos.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="retratos.html"
+                       class="collection-card"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/retratos/portada.jpg"
-                            alt="Fotografía de retratos Lens Studio PV"
+                            alt="Fotografía de retratos"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>03 / 07</span>
+
                             <span>PORTRAITS</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Retratos</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 Tu esencia, sin artificios.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- DRON -->
-                    <a class="collection-card card-wide"
-                       href="dron.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="dron.html"
+                       class="collection-card collection-wide"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/dron/portada.jpg"
-                            alt="Fotografía y video aéreo con dron Lens Studio PV"
+                            alt="Fotografía aérea y video con dron"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>04 / 07</span>
+
                             <span>AERIAL STORIES</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Dron</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 Otra altura. Otra forma de contar.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- EVENTOS -->
-                    <a class="collection-card"
-                       href="eventos.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="eventos.html"
+                       class="collection-card"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/eventos/portada.png"
-                            alt="Fotografía de eventos Lens Studio PV"
+                            alt="Fotografía de eventos"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>05 / 07</span>
+
                             <span>LIVE MOMENTS</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Eventos</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 La energía de estar ahí.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- PAISAJES -->
-                    <a class="collection-card"
-                       href="paisajes.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="paisajes.html"
+                       class="collection-card"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/paisajes/portada.png"
-                            alt="Fotografía de paisajes Lens Studio PV"
+                            alt="Fotografía de paisajes"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>06 / 07</span>
+
                             <span>LANDSCAPES</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Paisajes</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 Lugares que hablan por sí solos.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
 
                     <!-- NATURALEZA -->
-                    <a class="collection-card"
-                       href="naturaleza.html"
-                       data-reveal="up"
-                       data-tilt>
+                    <a href="naturaleza.html"
+                       class="collection-card"
+                       data-tilt
+                       data-reveal>
 
                         <img
                             src="imagenes/naturaleza/portada.png"
-                            alt="Fotografía de naturaleza Lens Studio PV"
+                            alt="Fotografía de naturaleza"
                             loading="lazy">
 
-                        <span class="card-shade"></span>
+                        <span class="collection-shade"></span>
 
-                        <span class="card-top">
+
+                        <span class="collection-card-top">
+
                             <span>07 / 07</span>
+
                             <span>WILD DETAILS</span>
+
                         </span>
 
-                        <span class="card-content">
+
+                        <span class="collection-card-content">
+
                             <small>COLECCIÓN</small>
+
                             <strong>Naturaleza</strong>
-                            <span class="card-description">
+
+                            <span class="collection-description">
                                 La belleza en los pequeños detalles.
                             </span>
-                            <span class="card-arrow">
+
+                            <span class="collection-arrow">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </span>
+
                         </span>
 
                     </a>
+
 
                 </div>
 
 
-                <div class="collections-footer" data-reveal="up">
+                <div class="collections-bottom">
 
-                    <span>UNA SELECCIÓN DE NUESTRO UNIVERSO VISUAL</span>
+                    <span>
+                        LENS STUDIO PV — VISUAL JOURNAL
+                    </span>
 
                     <a href="https://wa.me/523221502021"
                        target="_blank"
                        rel="noopener noreferrer">
 
-                        CREA ALGO CON NOSOTROS
+                        CUÉNTANOS TU PROYECTO
+
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
 
                     </a>
@@ -694,280 +1066,372 @@
 
 
 
-        <!-- ==========================================
-             BANNER CINEMATOGRÁFICO
-        =========================================== -->
+        <!-- ==================================================
+             SECCIÓN CINEMATOGRÁFICA
+        =================================================== -->
 
-        <section class="cinema-section">
+        <section class="cinematic-section">
 
-            <div class="cinema-image" aria-hidden="true">
+            <div class="cinematic-image">
+
                 <img
                     src="imagenes/hero.jpg"
                     alt=""
                     loading="lazy">
+
             </div>
 
-            <div class="cinema-overlay"></div>
 
-            <div class="cinema-content page-shell" data-reveal="up">
+            <div class="cinematic-overlay"></div>
 
-                <p class="section-label">
-                    04 — MÁS ALLÁ DEL INSTANTE
-                </p>
 
-                <h2>
-                    El recuerdo cambia.<br>
-                    La emoción <em>permanece.</em>
-                </h2>
+            <div class="cinematic-content page-container"
+                 data-reveal>
 
-                <span class="cinema-signature">
-                    LENS STUDIO PV · PHOTO / FILM / CONTENT
+                <span class="section-eyebrow">
+                    05 — EL ARTE DE RECORDAR
                 </span>
 
-            </div>
-
-            <span class="cinema-index">
-                VISUAL JOURNAL — 2026
-            </span>
-
-        </section>
-
-
-
-        <!-- ==========================================
-             EXPERIENCIA / PROCESO
-        =========================================== -->
-
-        <section class="experience section-space" id="experiencia">
-
-            <div class="page-shell">
-
-                <div class="section-heading" data-reveal="up">
-
-                    <div>
-
-                        <p class="section-label">
-                            05 — NUESTRO PROCESO
-                        </p>
-
-                        <h2>
-                            De la idea a<br>
-                            <em>la emoción.</em>
-                        </h2>
-
-                    </div>
-
-                    <div class="heading-aside">
-
-                        <p>
-                            Una experiencia cercana, clara y creativa
-                            en cada etapa.
-                        </p>
-
-                        <span>EL PROCESO LENS STUDIO</span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="process-list">
-
-                    <article class="process-item" data-reveal="up">
-
-                        <span class="process-number">01</span>
-
-                        <div class="process-icon">
-                            <i class="fa-regular fa-comments"></i>
-                        </div>
-
-                        <div class="process-copy">
-                            <h3>Conversamos</h3>
-                            <p>
-                                Escuchamos lo que imaginas, tus referencias
-                                y lo que quieres conservar de ese momento.
-                            </p>
-                        </div>
-
-                        <span class="process-symbol">↗</span>
-
-                    </article>
-
-
-                    <article class="process-item" data-reveal="up">
-
-                        <span class="process-number">02</span>
-
-                        <div class="process-icon">
-                            <i class="fa-solid fa-compass-drafting"></i>
-                        </div>
-
-                        <div class="process-copy">
-                            <h3>Planeamos</h3>
-                            <p>
-                                Definimos concepto, locación, tiempos y
-                                los detalles para que todo fluya con naturalidad.
-                            </p>
-                        </div>
-
-                        <span class="process-symbol">↗</span>
-
-                    </article>
-
-
-                    <article class="process-item" data-reveal="up">
-
-                        <span class="process-number">03</span>
-
-                        <div class="process-icon">
-                            <i class="fa-solid fa-camera-retro"></i>
-                        </div>
-
-                        <div class="process-copy">
-                            <h3>Capturamos</h3>
-                            <p>
-                                Trabajamos con atención a la luz, la composición
-                                y, sobre todo, a lo que sucede de verdad.
-                            </p>
-                        </div>
-
-                        <span class="process-symbol">↗</span>
-
-                    </article>
-
-
-                    <article class="process-item" data-reveal="up">
-
-                        <span class="process-number">04</span>
-
-                        <div class="process-icon">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        </div>
-
-                        <div class="process-copy">
-                            <h3>Damos forma</h3>
-                            <p>
-                                Seleccionamos y cuidamos cada imagen para
-                                entregar una historia coherente y con identidad.
-                            </p>
-                        </div>
-
-                        <span class="process-symbol">↗</span>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- ==========================================
-             CONTACTO
-        =========================================== -->
-
-        <section class="contact-section" id="contacto">
-
-            <div class="contact-orbit orbit-one" aria-hidden="true"></div>
-            <div class="contact-orbit orbit-two" aria-hidden="true"></div>
-
-            <div class="page-shell contact-inner" data-reveal="up">
-
-                <p class="section-label">
-                    06 — EL SIGUIENTE CAPÍTULO
-                </p>
 
                 <h2>
-                    ¿Qué historia<br>
-                    vamos a <em>crear?</em>
+
+                    El instante termina.<br>
+
+                    <em>La emoción permanece.</em>
+
                 </h2>
 
+
                 <p>
-                    Cuéntanos qué tienes en mente. Nos encantará convertir
-                    esa idea en algo que puedas conservar para siempre.
+
+                    PHOTO · FILM · CONTENT
+
                 </p>
 
-                <div class="contact-actions">
+            </div>
 
-                    <a class="button button-light magnetic"
-                       href="https://wa.me/523221502021"
+        </section>
+
+
+
+        <!-- ==================================================
+             EXPERIENCIA / PROCESO
+        =================================================== -->
+
+        <section class="experience section-space"
+                 id="experiencia">
+
+            <div class="page-container">
+
+
+                <div class="experience-heading" data-reveal>
+
+                    <span class="section-eyebrow">
+                        06 — NUESTRA EXPERIENCIA
+                    </span>
+
+                    <h2>
+
+                        Una idea.<br>
+
+                        Un proceso.<br>
+
+                        <em>Un recuerdo.</em>
+
+                    </h2>
+
+                    <p>
+
+                        Acompañamos tu proyecto desde la primera
+                        conversación hasta la entrega final.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="experience-list">
+
+
+                    <!-- PASO 1 -->
+                    <article class="experience-item"
+                             data-reveal>
+
+                        <span class="experience-number">
+                            01
+                        </span>
+
+                        <span class="experience-icon">
+                            <i class="fa-regular fa-comments"></i>
+                        </span>
+
+                        <div class="experience-text">
+
+                            <h3>Conversamos</h3>
+
+                            <p>
+                                Conocemos tu idea, tus referencias
+                                y lo que deseas transmitir.
+                            </p>
+
+                        </div>
+
+                        <span class="experience-arrow">↗</span>
+
+                    </article>
+
+
+
+                    <!-- PASO 2 -->
+                    <article class="experience-item"
+                             data-reveal>
+
+                        <span class="experience-number">
+                            02
+                        </span>
+
+                        <span class="experience-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </span>
+
+                        <div class="experience-text">
+
+                            <h3>Planeamos</h3>
+
+                            <p>
+                                Organizamos la sesión, los tiempos,
+                                el concepto y cada detalle.
+                            </p>
+
+                        </div>
+
+                        <span class="experience-arrow">↗</span>
+
+                    </article>
+
+
+
+                    <!-- PASO 3 -->
+                    <article class="experience-item"
+                             data-reveal>
+
+                        <span class="experience-number">
+                            03
+                        </span>
+
+                        <span class="experience-icon">
+                            <i class="fa-solid fa-camera"></i>
+                        </span>
+
+                        <div class="experience-text">
+
+                            <h3>Capturamos</h3>
+
+                            <p>
+                                Trabajamos con creatividad, técnica
+                                y atención a los momentos reales.
+                            </p>
+
+                        </div>
+
+                        <span class="experience-arrow">↗</span>
+
+                    </article>
+
+
+
+                    <!-- PASO 4 -->
+                    <article class="experience-item"
+                             data-reveal>
+
+                        <span class="experience-number">
+                            04
+                        </span>
+
+                        <span class="experience-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </span>
+
+                        <div class="experience-text">
+
+                            <h3>Entregamos</h3>
+
+                            <p>
+                                Cuidamos el resultado final para
+                                que cada imagen conserve su esencia.
+                            </p>
+
+                        </div>
+
+                        <span class="experience-arrow">↗</span>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             CONTACTO
+        =================================================== -->
+
+        <section class="contact-section"
+                 id="contacto">
+
+
+            <div class="contact-decoration"
+                 aria-hidden="true">
+
+                <div class="contact-orbit"></div>
+                <div class="contact-orbit orbit-second"></div>
+
+            </div>
+
+
+            <div class="page-container contact-content"
+                 data-reveal>
+
+
+                <span class="section-eyebrow">
+                    07 — COMENCEMOS ALGO NUEVO
+                </span>
+
+
+                <h2>
+
+                    Tu próxima historia<br>
+
+                    comienza <em>aquí.</em>
+
+                </h2>
+
+
+                <p>
+
+                    Cuéntanos qué tienes en mente.
+                    Nos encantará ayudarte a convertir esa
+                    idea en un recuerdo inolvidable.
+
+                </p>
+
+
+                <div class="contact-buttons">
+
+                    <a href="https://wa.me/523221502021"
                        target="_blank"
-                       rel="noopener noreferrer">
+                       rel="noopener noreferrer"
+                       class="button button-primary">
 
                         <i class="fa-brands fa-whatsapp"></i>
-                        <span>Iniciar conversación</span>
+
+                        <span>Hablemos por WhatsApp</span>
+
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
 
                     </a>
 
-                    <a class="contact-email"
-                       href="mailto:lensstudiopv@gmail.com">
-                        lensstudiopv@gmail.com
-                    </a>
+                </div>
+
+
+                <a href="mailto:lensstudiopv@gmail.com"
+                   class="contact-email">
+
+                    lensstudiopv@gmail.com
+
+                </a>
+
+
+                <div class="contact-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    PUERTO VALLARTA, JALISCO · MÉXICO
 
                 </div>
 
-                <span class="contact-location">
-                    <i class="fa-solid fa-location-dot"></i>
-                    PUERTO VALLARTA, JALISCO · MÉXICO
-                </span>
 
             </div>
 
         </section>
+
 
     </main>
 
 
 
-    <!-- ==========================================
+    <!-- ==================================================
          FOOTER
-    =========================================== -->
+    =================================================== -->
 
-    <footer class="site-footer">
+    <footer class="footer">
 
-        <div class="page-shell footer-main">
+        <div class="page-container footer-main">
 
-            <a class="footer-brand" href="#inicio">
 
-                <span class="footer-monogram">
+            <!-- LOGOTIPO -->
+            <a href="#inicio" class="footer-brand">
+
+                <span class="footer-symbol">
                     L<span>.</span>
                 </span>
 
-                <span>
-                    <strong>LENS STUDIO</strong>
+                <span class="footer-brand-text">
+
+                    <strong>LENS STUDIO PV</strong>
+
                     <small>PHOTO · FILM · CONTENT</small>
+
                 </span>
 
             </a>
 
 
-            <div class="footer-links">
 
-                <span class="footer-label">EXPLORA</span>
+            <!-- NAVEGACIÓN -->
+            <div class="footer-column">
 
-                <a href="#esencia">El estudio</a>
+                <span class="footer-heading">
+                    EXPLORA
+                </span>
+
+                <a href="#inicio">Inicio</a>
+
+                <a href="#estudio">El estudio</a>
+
                 <a href="#colecciones">Colecciones</a>
-                <a href="#experiencia">Proceso</a>
+
+                <a href="#experiencia">Experiencia</a>
+
                 <a href="#contacto">Contacto</a>
 
             </div>
 
 
-            <div class="footer-links">
 
-                <span class="footer-label">CONTACTO</span>
+            <!-- CONTACTO -->
+            <div class="footer-column">
 
-                <a href="mailto:lensstudiopv@gmail.com">
-                    Correo electrónico
-                </a>
+                <span class="footer-heading">
+                    CONTACTO
+                </span>
 
                 <a href="https://wa.me/523221502021"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     WhatsApp
+
+                </a>
+
+                <a href="mailto:lensstudiopv@gmail.com">
+
+                    Correo electrónico
+
                 </a>
 
                 <span>Puerto Vallarta, México</span>
@@ -975,49 +1439,72 @@
             </div>
 
 
-            <div class="footer-social">
 
-                <span class="footer-label">SÍGUENOS</span>
+            <!-- REDES -->
+            <div class="footer-column footer-social">
 
-                <div class="social-row">
+                <span class="footer-heading">
+                    SÍGUENOS
+                </span>
 
-                    <a href="#" aria-label="Instagram de Lens Studio PV">
+
+                <div class="social-links">
+
+                    <a href="#"
+                       aria-label="Instagram de Lens Studio PV">
+
                         <i class="fa-brands fa-instagram"></i>
+
                     </a>
 
-                    <a href="#" aria-label="Facebook de Lens Studio PV">
+
+                    <a href="#"
+                       aria-label="Facebook de Lens Studio PV">
+
                         <i class="fa-brands fa-facebook-f"></i>
+
                     </a>
 
-                    <a href="#" aria-label="TikTok de Lens Studio PV">
+
+                    <a href="#"
+                       aria-label="TikTok de Lens Studio PV">
+
                         <i class="fa-brands fa-tiktok"></i>
+
                     </a>
 
                 </div>
 
                 <small>
-                    Próximamente, nuestros enlaces sociales.
+                    Fotografía · Film · Contenido
                 </small>
 
             </div>
 
+
         </div>
 
 
-        <!-- COPYRIGHT -->
-        <div class="page-shell footer-bottom">
 
-            <span>
+        <!-- COPYRIGHT -->
+        <div class="page-container footer-bottom">
+
+            <p>
+
                 © <span data-current-year>2026</span>
                 LENS STUDIO PV. TODOS LOS DERECHOS RESERVADOS.
-            </span>
+
+            </p>
+
 
             <a href="#inicio">
-                VOLVER AL INICIO
+
+                VOLVER ARRIBA
+
                 <i class="fa-solid fa-arrow-up"></i>
+
             </a>
 
-            <span>HECHO PARA CONTAR HISTORIAS.</span>
 
         </div>
 
@@ -1025,19 +1512,26 @@
 
 
 
-    <!-- WHATSAPP FLOTANTE -->
-    <a class="whatsapp-float"
-       href="https://wa.me/523221502021"
+    <!-- ==================================================
+         WHATSAPP FLOTANTE
+    =================================================== -->
+
+    <a href="https://wa.me/523221502021"
+       class="whatsapp-float"
        target="_blank"
        rel="noopener noreferrer"
-       aria-label="Contactar a Lens Studio por WhatsApp">
+       aria-label="Contactar a Lens Studio PV por WhatsApp">
 
         <i class="fa-brands fa-whatsapp"></i>
 
     </a>
 
 
-    <!-- VOLVER ARRIBA -->
+
+    <!-- ==================================================
+         BOTÓN VOLVER ARRIBA
+    =================================================== -->
+
     <button class="back-to-top"
             id="backToTop"
             type="button"
@@ -1046,6 +1540,8 @@
         <i class="fa-solid fa-arrow-up"></i>
 
     </button>
+
+
 
 </body>
 </html>
